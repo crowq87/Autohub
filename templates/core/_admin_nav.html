@@ -1,8 +1,8 @@
 {# Admin section header + tabs. Usage: {% include 'core/_admin_nav.html' with active='overview' %} #}
-<div class="ad-header">
+<div class="adm-header">
   <div>
-    <h1 class="ad-title">{% if active == 'users' %}Manage Users{% else %}Admin Dashboard{% endif %}</h1>
-    <p class="ad-sub">
+    <h1 class="adm-title">{% if active == 'users' %}Manage Users{% else %}Admin Dashboard{% endif %}</h1>
+    <p class="adm-sub">
       {% if active == 'users' %}Search, edit, ban or remove accounts without leaving AutoHub.
       {% else %}Platform overview &middot; {% now "l, F j, Y" %}{% endif %}
     </p>
@@ -12,7 +12,7 @@
   </div>
 </div>
 
-<nav class="ad-tabs">
-  <a href="{% url 'admin_dashboard' %}" class="ad-tab {% if active == 'overview' %}active{% endif %}"><i class="bi bi-speedometer2"></i>Overview</a>
-  <a href="{% url 'admin_users' %}" class="ad-tab {% if active == 'users' %}active{% endif %}"><i class="bi bi-people"></i>Users</a>
+<nav class="adm-tabs">
+  <a href="{% url 'admin_dashboard' %}" class="adm-tab {% if active == 'overview' %}active{% endif %}"><i class="bi bi-speedometer2"></i>Overview</a>
+  <a href="{% url 'admin_users' %}" class="adm-tab {% if active == 'users' %}active{% endif %}"><i class="bi bi-people"></i>Users</a>
 </nav>
